@@ -6,7 +6,8 @@ If you're using Duolingo or similar and are trying to do the speaking practice o
 
 *The extension will take ~1GB of ram on normal use. Remember it is using a local AI Model so, I've implemented decent memory management to compensate.*
 
-~~~~~~~~~~~~~~~~~~~~
+____________________________________________________
+
 
 ❗ General Recommendations:
 
